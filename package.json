@@ -1,0 +1,29 @@
+{
+  "name": "aeo-check",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI to audit any website's AI search readiness (robots.txt AI crawlers, /llms.txt, JSON-LD entities, and SSR visibility).",
+  "type": "module",
+  "bin": {
+    "aeo-check": "./bin/aeo-check.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "aeo",
+    "llms-txt",
+    "robots-txt",
+    "oai-searchbot",
+    "perplexitybot",
+    "json-ld",
+    "seo",
+    "cli"
+  ],
+  "author": "Eason Wang <support@aeogauge.com> (https://aeogauge.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yishan-wang0313/aeo-check.git"
+  },
+  "homepage": "https://aeogauge.com"
+}
